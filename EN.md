@@ -1,4 +1,4 @@
-![Sebastián Jurado García · AI Automation Engineer · Manizales, Colombia](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/cable.svg)
+![Sebastián Jurado García · AI Automation Engineer · Manizales, Colombia](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/cloud-ai.svg)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sebastianjuradx1998"><img width="21%" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/linkedin.svg" alt="LinkedIn"></a>
@@ -18,11 +18,11 @@ I lead operations at **PASIMÉTRICA**. I build automations with Python and n8n, 
 
 ## Applied AI and integrations
 
-![AI Agents, n8n, Python, JavaScript, REST APIs, Webhooks, WhatsApp Cloud API, Google Apps Script](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/stack.svg)
+![AI Agents, n8n, Python, JavaScript, REST APIs, Webhooks, WhatsApp Cloud API, Google Apps Script](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/ai-tools.svg)
 
 ## Five messages. How many events would you store?
 
-[![Replay · Five simulated deliveries, including a duplicate and a conflicting retry](assets/replay.svg)](lab/README.md)
+[![Replay · Five simulated deliveries, including a duplicate and a conflicting retry](assets/event-flow.svg)](lab/README.md)
 
 **Replay** is a small Python experiment. Change the invoice amount or retry count to see which events are stored, flagged or ignored. All data is synthetic.
 

@@ -1,4 +1,4 @@
-![Sebastián Jurado García · AI Automation Engineer · Manizales, Colombia](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/cable.svg)
+![Sebastián Jurado García · AI Automation Engineer · Manizales, Colombia](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/cloud-ai.svg)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sebastianjuradx1998"><img width="21%" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/linkedin.svg" alt="LinkedIn"></a>
@@ -18,11 +18,11 @@ Lidero operaciones en **PASIMÉTRICA**. Desarrollo automatizaciones con Python y
 
 ## IA aplicada e integraciones
 
-![AI Agents, n8n, Python, JavaScript, REST APIs, Webhooks, WhatsApp Cloud API, Google Apps Script](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/stack.svg)
+![AI Agents, n8n, Python, JavaScript, REST APIs, Webhooks, WhatsApp Cloud API, Google Apps Script](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/ai-tools.svg)
 
 ## Cinco mensajes. ¿Cuántos eventos guardarías?
 
-[![Replay · Cinco entregas simuladas. W-42 se repite y W-41 vuelve con otro importe.](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/replay.svg)](https://github.com/iamjuradx/iamjuradx/tree/main/lab)
+[![Replay · Cinco entregas simuladas. W-42 se repite y W-41 vuelve con otro importe.](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/event-flow.svg)](https://github.com/iamjuradx/iamjuradx/tree/main/lab)
 
 **Replay** es un experimento en Python. Cambia los importes y el número de reintentos para ver qué se guarda, qué se ignora y qué requiere revisión. Usa datos ficticios.
 
