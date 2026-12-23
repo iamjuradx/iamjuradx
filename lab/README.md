@@ -2,7 +2,7 @@
 
 [Ejecutar en Colab](https://colab.research.google.com/github/iamjuradx/iamjuradx/blob/main/lab/replay.ipynb) · [Código](replay.py) · [Pruebas](test_replay.py) · [Jugar](../turno/inicio.md)
 
-![Secuencia de cinco entregas](../assets/event-flow.svg)
+![Secuencia de cinco entregas](../assets/replay-console.svg)
 
 Un servicio de mensajería puede repetir un evento cuando pierde la confirmación. Esta simulación ilustra dos decisiones independientes. Primero se compara un importe extraído con el valor del CRM. Al guardar, un diccionario de Python conserva el primer mensaje de cada identificador.
 
@@ -34,3 +34,17 @@ El ejemplo usa una sola fuente, un diccionario en memoria. Cada ejecución empie
 En una integración con varios proveedores usaría una clave compuesta por proveedor e ID. Para conservar las alertas después de un reinicio, guardaría los conflictos en almacenamiento persistente. Las pruebas cubren repeticiones secuenciales, sin simular concurrencia ni entrega de mensajes a terceros.
 
 [Volver al perfil](https://github.com/iamjuradx)
+
+## Variante para n8n · JavaScript
+
+[Ver el nodo Code](route-n8n.js) · [Pruebas locales](test-route.cjs)
+
+La variante compara importes por ítem. A diferencia del ejemplo Python, no conserva estado entre mensajes. Para probarla, pega el contenido en un nodo Code de JavaScript en modo **Run Once for All Items**. Ejemplo de entrada ficticia:
+
+```json
+{"event_id":"W-42","invoice_cop":83910000,"crm_cop":83190000}
+```
+
+El resultado contiene la referencia y la ruta REVIEW. Un nodo Switch puede separar MATCH (coincidencia), REVIEW (diferencia), MISSING (dato ausente) e INVALID (formato incorrecto). Ninguna ruta autoriza pagos.
+
+Para comprobar la lógica sin n8n, ejecuta `node --test lab/test-route.cjs` desde la raíz con Node.js 20 o posterior. Las pruebas simulan la entrada del nodo.

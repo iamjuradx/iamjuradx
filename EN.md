@@ -16,13 +16,17 @@ I lead operations at **PASIMÉTRICA**. I build automations with Python and n8n, 
 | :--- | :--- | :--- |
 | **COP 50M+ per month** processed by the payment gateway I built for Rocasol. | **3 developers** coordinated on an AI product at Evolución Inteligente. | **20–30 agents** per team under my supervision at Konecta for Simyo Spain. |
 
-## Applied AI and integrations
+## KeAI · Ruby on Rails, n8n and custom automation
 
-![AI Agents, n8n, Python, JavaScript, REST APIs, Webhooks, WhatsApp Cloud API, Google Apps Script](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/ai-tools.svg)
+At **KeAI** I built **Ruby on Rails** modules to import, query and update records. I used **n8n** to orchestrate workflows across WhatsApp Cloud API, the CRM and Google Sheets. I also designed AI agents for sales, collections and logistics.
+
+![WhatsApp Cloud API, n8n, Ruby on Rails, AI Agents, CRM, Python, JavaScript, REST APIs, Webhooks, Google Apps Script](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/automation-map.svg)
+
+**Synthetic example** · [JavaScript for n8n](lab/route-n8n.js) · [6 tests](lab/test-route.cjs)
 
 ## Five messages. How many events would you store?
 
-[![Replay · Five simulated deliveries, including a duplicate and a conflicting retry](assets/event-flow.svg)](lab/README.md)
+[![Replay · Five simulated deliveries, including a duplicate and a conflicting retry](assets/replay-console.svg)](lab/README.md)
 
 **Replay** is a small Python experiment. Change the invoice amount or retry count to see which events are stored, flagged or ignored. All data is synthetic.
 
@@ -40,8 +44,6 @@ Three distinct events are stored. The third delivery repeats an earlier message 
 ## From a message to a case
 
 At **PASIMÉTRICA** I help define requirements, develop and test a CRM for VAT refund requests. It brings WhatsApp conversations, documents and payment status together in one place.
-
-At **Evolución Inteligente** I designed AI agents for sales, collections and logistics. I built Ruby on Rails modules for querying and updating records and connected WhatsApp Cloud API to a CRM and Google Sheets.
 
 <details>
 <summary><strong>Other projects, leadership and education</strong></summary>

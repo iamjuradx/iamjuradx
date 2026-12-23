@@ -16,13 +16,17 @@ Lidero operaciones en **PASIMÉTRICA**. Desarrollo automatizaciones con Python y
 | :--- | :--- | :--- |
 | **Más de 50 millones de COP al mes** procesados por la pasarela que desarrollé para Rocasol. | **3 desarrolladores** coordinados en Evolución Inteligente para construir un producto de IA. | **20 a 30 agentes** a mi cargo por equipo en Konecta, en la operación de Simyo España. |
 
-## IA aplicada e integraciones
+## KeAI · Ruby on Rails, n8n y automatización con código
 
-![AI Agents, n8n, Python, JavaScript, REST APIs, Webhooks, WhatsApp Cloud API, Google Apps Script](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/ai-tools.svg)
+En **KeAI** desarrollé módulos en **Ruby on Rails** para cargar, consultar y actualizar datos. Con **n8n** coordiné flujos entre WhatsApp Cloud API, el CRM y Google Sheets. También diseñé agentes de IA para ventas, cobranza y logística.
+
+![WhatsApp Cloud API, n8n, Ruby on Rails, AI Agents, CRM, Python, JavaScript, REST APIs, Webhooks, Google Apps Script](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/automation-map.svg)
+
+**Ejemplo con datos ficticios** · [JavaScript para n8n](https://github.com/iamjuradx/iamjuradx/blob/main/lab/route-n8n.js) · [6 pruebas](https://github.com/iamjuradx/iamjuradx/blob/main/lab/test-route.cjs)
 
 ## Cinco mensajes. ¿Cuántos eventos guardarías?
 
-[![Replay · Cinco entregas simuladas. W-42 se repite y W-41 vuelve con otro importe.](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/event-flow.svg)](https://github.com/iamjuradx/iamjuradx/tree/main/lab)
+[![Replay · Cinco entregas simuladas. W-42 se repite y W-41 vuelve con otro importe.](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/replay-console.svg)](https://github.com/iamjuradx/iamjuradx/tree/main/lab)
 
 **Replay** es un experimento en Python. Cambia los importes y el número de reintentos para ver qué se guarda, qué se ignora y qué requiere revisión. Usa datos ficticios.
 
@@ -44,8 +48,6 @@ La trampa está en el último mensaje. El proveedor reutiliza el ID de un evento
 ## Del mensaje al expediente
 
 En **PASIMÉTRICA** participo en el levantamiento de requerimientos, el desarrollo y las pruebas de un CRM para devoluciones de IVA. Cada orden reúne la conversación de WhatsApp, los documentos y el estado de los pagos.
-
-En **Evolución Inteligente** diseñé agentes de IA para ventas, cobranza y logística. Desarrollé módulos en Ruby on Rails para consultar y actualizar datos y conecté WhatsApp Cloud API con el CRM y Google Sheets.
 
 <details>
 <summary><strong>Otros proyectos, liderazgo y formación</strong></summary>
