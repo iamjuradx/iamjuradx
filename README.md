@@ -1,39 +1,44 @@
 ![Sebastián Jurado · AI Automation Engineer · Manizales, Colombia](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/manizales.svg)
 
-[LinkedIn](https://www.linkedin.com/in/sebastianjuradx1998) · [Correo](mailto:juansebastianjuradogarcia@gmail.com) · [Jugar a Turno de noche](https://github.com/iamjuradx/iamjuradx/blob/main/turno/inicio.md)
+**[English](https://github.com/iamjuradx/iamjuradx/blob/main/EN.md)**　·　[LinkedIn](https://www.linkedin.com/in/sebastianjuradx1998)　·　[Correo](mailto:juansebastianjuradogarcia@gmail.com)　·　[▶ Jugar a Turno de noche](https://github.com/iamjuradx/iamjuradx/blob/main/turno/inicio.md)
 
-Soy **Sebastián Jurado García**. Lidero operaciones en **PASIMÉTRICA** y desarrollo automatizaciones para los equipos que atienden cada caso. Una pregunta guía mi trabajo: ¿qué puede resolver el sistema y cuándo debe intervenir una persona?
+Soy **Sebastián Jurado García**. Lidero operaciones en **PASIMÉTRICA** y desarrollo automatizaciones con Python, JavaScript y n8n. Trabajo en el punto donde una decisión técnica cambia lo que le pasa a un cliente. Por ejemplo, ¿qué hacemos si la IA lee mal un dígito de una factura?
+
+## Cinco mensajes. ¿Cuántos eventos guardarías?
+
+[![Replay · Cinco entregas simuladas. W-42 se repite y W-41 vuelve con otro importe.](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/replay.svg)](https://github.com/iamjuradx/iamjuradx/tree/main/lab)
+
+**Replay** es un experimento en Python y SQLite. Cambia los importes y el número de reintentos para ver qué se guarda, qué se ignora y qué requiere revisión. Usa datos ficticios.
+
+**[Probar en Colab ↗](https://colab.research.google.com/github/iamjuradx/iamjuradx/blob/main/lab/replay.ipynb)**　·　[Ver el código](https://github.com/iamjuradx/iamjuradx/blob/main/lab/replay.py)　·　[8 pruebas](https://github.com/iamjuradx/iamjuradx/blob/main/lab/test_replay.py)
+
+<details>
+<summary><strong>Ver la respuesta y el caso que puede pasar desapercibido</strong></summary>
+
+Quedan **tres eventos únicos**. Solo uno tiene importes coincidentes. El segundo necesita revisión y al tercero le falta un dato. El ejemplo se detiene antes de crear órdenes.
+
+La trampa está en el último mensaje. El proveedor reutiliza el ID de un evento anterior con un importe diferente. Descartarlo como duplicado ocultaría el cambio. Replay conserva el valor original y señala el conflicto.
+
+</details>
+
+> **Turno de noche** · 22:07 · Manizales  
+> Llegan dos avisos a la vez. Una factura no cuadra. La API deja de responder.  
+> **[Tomar la guardia →](https://github.com/iamjuradx/iamjuradx/blob/main/turno/inicio.md)**　Tres decisiones dentro de GitHub.
 
 ## Del mensaje al expediente
 
-En PASIMÉTRICA participo en el levantamiento de requerimientos, el desarrollo y las pruebas de un CRM para gestionar solicitudes de devolución de IVA. El equipo puede consultar conversaciones de WhatsApp, documentos y pagos en una misma orden.
+En **PASIMÉTRICA** participo en el levantamiento de requerimientos, el desarrollo y las pruebas de un CRM para devoluciones de IVA. Cada orden reúne la conversación de WhatsApp, los documentos y el estado de los pagos. Combino extracción de datos con IA y revisión humana para detectar diferencias entre facturas y certificados de la UPME.
 
-- **Validación documental.** Combino extracción de datos con IA y revisión humana para identificar diferencias entre facturas y certificados de la UPME.
-- **Seguimiento.** Automatizo el agendamiento de citas y el seguimiento de solicitudes ante la DIAN. Coordino la atención de incidencias cuando un trámite necesita intervención.
-
-Trabajo con **Python, JavaScript, n8n y Google Apps Script**. Conecto aplicaciones mediante APIs REST y webhooks.
-
-## Turno de noche · Minijuego
-
-> Son las 22:07. El CRM recibe dos veces el mismo mensaje. Tienes tres decisiones para cerrar el turno sin duplicar órdenes ni perder documentos.
->
-> **[▶ Empezar el turno](https://github.com/iamjuradx/iamjuradx/blob/main/turno/inicio.md)** · 3 rondas · Datos ficticios · Se juega en GitHub
-
-## Otros proyectos
-
-| Proyecto | Mi aporte |
-| --- | --- |
-| Rocasol | Desarrollé una pasarela con validación de pagos que procesa más de **50 millones de COP al mes**. |
-| 100% Huevos | Desarrollé un flujo de preventa que identifica clientes a menos de **5 km** y activa el contacto comercial. |
-| Distribución | Participé en el desarrollo de un asistente de IA que organiza rutas y prioridades diarias de entrega. |
+En **Evolución Inteligente** coordiné a **3 desarrolladores** y diseñé agentes de IA para ventas, cobranza y logística. Antes, en **Konecta**, lideré equipos de **20 a 30 personas**. Esa experiencia influye en cómo diseño las automatizaciones: la persona que recibe una incidencia necesita saber qué pasó y qué puede hacer.
 
 <details>
-<summary><strong>Experiencia en liderazgo y desarrollo</strong></summary>
+<summary><strong>Más proyectos y formación</strong></summary>
 
-- **Evolución Inteligente · AI Product Engineer.** Coordiné a 3 desarrolladores y diseñé agentes para ventas, cobranza y logística con integraciones en Ruby on Rails y WhatsApp Cloud API.
-- **Emergia · Analista de Workforce Management.** Automaticé informes y consolidé datos de telefonía, CRM y asistencia con SQL y Apps Script.
-- **Konecta · Supervisor de operaciones.** Lideré equipos de 20 a 30 personas para Simyo España. Hice seguimiento al desempeño y coordiné planes de mejora y formación.
+- **Rocasol** · Desarrollé una pasarela con validación de pagos que procesa más de 50 millones de COP al mes.
+- **100% Huevos** · Desarrollé un flujo de preventa que identifica clientes a menos de 5 km y activa el contacto comercial.
+- **Distribución** · Participé en un asistente de IA que organiza rutas y prioridades de entrega.
+- **Emergia** · Automaticé informes de planificación operativa con SQL y Google Apps Script, integrando datos de telefonía, CRM y asistencia.
 
-Estudio Ingeniería de Sistemas y Telecomunicaciones en la Universidad de Manizales.
+Estudio Ingeniería de Sistemas y Telecomunicaciones en la Universidad de Manizales. Trabajo con APIs REST, webhooks, WhatsApp Cloud API y Ruby on Rails.
 
 </details>

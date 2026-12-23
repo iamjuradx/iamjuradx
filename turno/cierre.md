@@ -13,3 +13,5 @@ El servicio ya había registrado el envío. Recuperaste el comprobante con la re
 | Consultar el estado antes de reenviar | Idempotencia y recuperación ante fallos |
 
 [↺ Jugar otra vez](inicio.md)　·　[Volver al perfil de Sebastián](https://github.com/iamjuradx)
+
+**[Abrir Replay](../lab/README.md)** · Prueba con Python qué ocurre cuando el mismo identificador regresa con otros datos.
