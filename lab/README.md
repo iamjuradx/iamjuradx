@@ -2,7 +2,7 @@
 
 [Ejecutar en Colab](https://colab.research.google.com/github/iamjuradx/iamjuradx/blob/main/lab/replay.ipynb) · [Código](replay.py) · [Pruebas](test_replay.py) · [Jugar](../turno/inicio.md)
 
-![Secuencia de cinco entregas](../assets/replay-console.svg)
+![Secuencia de cinco entregas](../assets/green-replay-console.svg)
 
 Un servicio de mensajería puede repetir un evento cuando pierde la confirmación. Esta simulación ilustra dos decisiones independientes. Primero se compara un importe extraído con el valor del CRM. Al guardar, un diccionario de Python conserva el primer mensaje de cada identificador.
 

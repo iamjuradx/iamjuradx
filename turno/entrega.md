@@ -1,4 +1,4 @@
-![Turno de noche · Entrega](../assets/entrega.svg)
+![Turno de noche · Entrega](../assets/green-entrega.svg)
 
 # El silencio de la API
 

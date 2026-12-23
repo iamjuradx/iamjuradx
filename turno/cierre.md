@@ -1,4 +1,4 @@
-![Turno de noche · Cierre](../assets/cierre.svg)
+![Turno de noche · Cierre](../assets/green-cierre.svg)
 
 # Turno cerrado　·　3/3
 

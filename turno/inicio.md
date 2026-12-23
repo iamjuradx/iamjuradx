@@ -1,4 +1,4 @@
-![Turno de noche · Mensaje](../assets/inicio.svg)
+![Turno de noche · Mensaje](../assets/green-inicio.svg)
 
 # Turno de noche
 

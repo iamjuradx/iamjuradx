@@ -1,9 +1,9 @@
-![Sebastián Jurado García · AI Automation Engineer · Manizales, Colombia](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/cloud-ai.svg)
+![Sebastián Jurado García · AI Automation Engineer · Manizales, Colombia](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/night-cable.svg)
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sebastianjuradx1998"><img width="21%" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/linkedin.svg" alt="LinkedIn"></a>
-  <a href="mailto:juansebastianjuradogarcia@gmail.com"><img width="21%" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/mail.svg" alt="Email"></a>
-  <a href="https://github.com/iamjuradx?tab=repositories"><img width="21%" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/github.svg" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/sebastianjuradx1998"><img width="21%" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/green-linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:juansebastianjuradogarcia@gmail.com"><img width="21%" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/green-mail.svg" alt="Email"></a>
+  <a href="https://github.com/iamjuradx?tab=repositories"><img width="21%" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/green-github.svg" alt="GitHub"></a>
 </p>
 
 [English version](https://github.com/iamjuradx/iamjuradx/blob/main/EN.md)　·　[Probar Replay](https://github.com/iamjuradx/iamjuradx/tree/main/lab)　·　[▶ Turno de noche](https://github.com/iamjuradx/iamjuradx/blob/main/turno/inicio.md)
@@ -20,13 +20,15 @@ Lidero operaciones en **PASIMÉTRICA**. Desarrollo automatizaciones con Python y
 
 En **KeAI** desarrollé módulos en **Ruby on Rails** para cargar, consultar y actualizar datos. Con **n8n** coordiné flujos entre WhatsApp Cloud API, el CRM y Google Sheets. También diseñé agentes de IA para ventas, cobranza y logística.
 
-![WhatsApp Cloud API, n8n, Ruby on Rails, AI Agents, CRM, Python, JavaScript, REST APIs, Webhooks, Google Apps Script](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/automation-map.svg)
+*Ejemplo de automatización · n8n recibe un evento de WhatsApp y lo dirige al CRM o a Google Sheets.*
+
+![WhatsApp Cloud API, webhook, n8n, CRM, Google Sheets · Ruby on Rails, AI Agents, Python, JavaScript, REST APIs, Google Apps Script](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/green-routing.svg)
 
 **Ejemplo con datos ficticios** · [JavaScript para n8n](https://github.com/iamjuradx/iamjuradx/blob/main/lab/route-n8n.js) · [6 pruebas](https://github.com/iamjuradx/iamjuradx/blob/main/lab/test-route.cjs)
 
 ## Cinco mensajes. ¿Cuántos eventos guardarías?
 
-[![Replay · Cinco entregas simuladas. W-42 se repite y W-41 vuelve con otro importe.](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/replay-console.svg)](https://github.com/iamjuradx/iamjuradx/tree/main/lab)
+[![Replay · Cinco entregas simuladas. W-42 se repite y W-41 vuelve con otro importe.](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/green-replay-console.svg)](https://github.com/iamjuradx/iamjuradx/tree/main/lab)
 
 **Replay** es un experimento en Python. Cambia los importes y el número de reintentos para ver qué se guarda, qué se ignora y qué requiere revisión. Usa datos ficticios.
 

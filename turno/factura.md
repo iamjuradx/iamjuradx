@@ -1,4 +1,4 @@
-![Turno de noche · Factura](../assets/factura.svg)
+![Turno de noche · Factura](../assets/green-factura.svg)
 
 # Una orden, dos valores
 
