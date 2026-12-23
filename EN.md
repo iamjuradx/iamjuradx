@@ -1,4 +1,4 @@
-![Sebastián Jurado García · AI Automation Engineer · Manizales, Colombia](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/night-cable.svg)
+![Sebastián Jurado García · AI Automation Engineer · Manizales, Colombia](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/manizales-real.svg)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sebastianjuradx1998"><img width="21%" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/green-linkedin.svg" alt="LinkedIn"></a>
@@ -15,6 +15,12 @@ I lead operations at **PASIMÉTRICA**. I build automations with Python and n8n, 
 | Payments | Product engineering | Operations |
 | :--- | :--- | :--- |
 | **COP 50M+ per month** processed by the payment gateway I built for Rocasol. | **3 developers** coordinated on an AI product at Evolución Inteligente. | **20–30 agents** per team under my supervision at Konecta for Simyo Spain. |
+
+## What if the AI and the CRM are both wrong?
+
+This Python demo checks six synthetic invoices against independently labeled totals. Test a ChatGPT response or explore the built-in example. An optional OpenAI API integration is included.
+
+[**Try without an API key ↗**](https://colab.research.google.com/github/iamjuradx/iamjuradx/blob/main/eval/demo.ipynb) · [ChatGPT prompt](https://github.com/iamjuradx/iamjuradx/blob/main/eval/prompt.txt) · [Code and tests](https://github.com/iamjuradx/iamjuradx/tree/main/eval)
 
 ## KeAI · Ruby on Rails, n8n and custom automation
 
@@ -58,3 +64,7 @@ At **PASIMÉTRICA** I help define requirements, develop and test a CRM for VAT r
 I study Systems and Telecommunications Engineering at Universidad de Manizales.
 
 </details>
+
+---
+
+© 2026 Juan Sebastián Jurado García · Manizales photo, supplied source — [Festival de la Montaña](https://festivaldelamontana.com/) · [Credits and rights](https://github.com/iamjuradx/iamjuradx/blob/main/CREDITS.md)

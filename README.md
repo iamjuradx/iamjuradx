@@ -1,4 +1,4 @@
-![Sebastián Jurado García · AI Automation Engineer · Manizales, Colombia](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/night-cable.svg)
+![Sebastián Jurado García · AI Automation Engineer · Manizales, Colombia](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/manizales-real.svg)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sebastianjuradx1998"><img width="21%" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/green-linkedin.svg" alt="LinkedIn"></a>
@@ -15,6 +15,12 @@ Lidero operaciones en **PASIMÉTRICA**. Desarrollo automatizaciones con Python y
 | Automatización de pagos | Desarrollo de producto | Liderazgo operativo |
 | :--- | :--- | :--- |
 | **Más de 50 millones de COP al mes** procesados por la pasarela que desarrollé para Rocasol. | **3 desarrolladores** coordinados en Evolución Inteligente para construir un producto de IA. | **20 a 30 agentes** a mi cargo por equipo en Konecta, en la operación de Simyo España. |
+
+## ¿Puede la IA equivocarse y aun así coincidir con el CRM?
+
+Construí una demo en Python que compara los importes extraídos de seis facturas ficticias con una referencia independiente. Puedes evaluar una respuesta de ChatGPT o usar el ejemplo precargado. El código incluye una integración opcional con la API de OpenAI.
+
+[**Probar sin clave ↗**](https://colab.research.google.com/github/iamjuradx/iamjuradx/blob/main/eval/demo.ipynb) · [ChatGPT prompt](https://github.com/iamjuradx/iamjuradx/blob/main/eval/prompt.txt) · [Código y pruebas](https://github.com/iamjuradx/iamjuradx/tree/main/eval)
 
 ## KeAI · Ruby on Rails, n8n y automatización con código
 
@@ -62,3 +68,7 @@ En **PASIMÉTRICA** participo en el levantamiento de requerimientos, el desarrol
 Estudio Ingeniería de Sistemas y Telecomunicaciones en la Universidad de Manizales.
 
 </details>
+
+---
+
+© 2026 Juan Sebastián Jurado García · Foto de Manizales, fuente indicada — [Festival de la Montaña](https://festivaldelamontana.com/) · [Créditos y derechos](https://github.com/iamjuradx/iamjuradx/blob/main/CREDITS.md)
