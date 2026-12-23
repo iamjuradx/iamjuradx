@@ -1,8 +1,23 @@
-![Sebastián Jurado · AI Automation Engineer · Manizales, Colombia](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/manizales.svg)
+![Sebastián Jurado García · AI Automation Engineer · Manizales, Colombia](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/cable.svg)
 
-**[English](https://github.com/iamjuradx/iamjuradx/blob/main/EN.md)**　·　[LinkedIn](https://www.linkedin.com/in/sebastianjuradx1998)　·　[Correo](mailto:juansebastianjuradogarcia@gmail.com)　·　[▶ Jugar a Turno de noche](https://github.com/iamjuradx/iamjuradx/blob/main/turno/inicio.md)
+<p align="center">
+  <a href="https://www.linkedin.com/in/sebastianjuradx1998"><img width="21%" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:juansebastianjuradogarcia@gmail.com"><img width="21%" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/mail.svg" alt="Email"></a>
+  <a href="https://github.com/iamjuradx?tab=repositories"><img width="21%" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/github.svg" alt="GitHub"></a>
+  <a href="https://www.youtube.com/@SebastianJurado98"><img width="21%" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/youtube.svg" alt="YouTube"></a>
+</p>
 
-Soy **Sebastián Jurado García**. Lidero operaciones en **PASIMÉTRICA** y desarrollo automatizaciones con Python, JavaScript y n8n. Trabajo en el punto donde una decisión técnica cambia lo que le pasa a un cliente. Por ejemplo, ¿qué hacemos si la IA lee mal un dígito de una factura?
+[English version](https://github.com/iamjuradx/iamjuradx/blob/main/EN.md)　·　[Probar Replay](https://github.com/iamjuradx/iamjuradx/tree/main/lab)　·　[▶ Turno de noche](https://github.com/iamjuradx/iamjuradx/blob/main/turno/inicio.md)
+
+Lidero operaciones en **PASIMÉTRICA**. Desarrollo automatizaciones con Python, JavaScript y n8n, e integro WhatsApp con sistemas de gestión. Uno de los retos que me interesa resolver es cómo evitar que un reintento de WhatsApp genere dos órdenes para un mismo mensaje.
+
+| Automatización de pagos | Desarrollo de producto | Liderazgo operativo |
+| :--- | :--- | :--- |
+| **Más de 50 millones de COP al mes** procesados por la pasarela que desarrollé para Rocasol. | **3 desarrolladores** coordinados en Evolución Inteligente para construir un producto de IA. | **20 a 30 agentes** a mi cargo por equipo en Konecta, en la operación de Simyo España. |
+
+## Tecnologías que utilizo
+
+![n8n, RPA, Google Apps Script, AI Agents, REST APIs, Python, JavaScript, Ruby on Rails, SQL, Node.js, WhatsApp Cloud API, Webhooks, React, Google Cloud, Heroku, Salesforce, Zendesk, Google Sheets, Power BI](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/stack.svg)
 
 ## Cinco mensajes. ¿Cuántos eventos guardarías?
 
@@ -29,16 +44,16 @@ La trampa está en el último mensaje. El proveedor reutiliza el ID de un evento
 
 En **PASIMÉTRICA** participo en el levantamiento de requerimientos, el desarrollo y las pruebas de un CRM para devoluciones de IVA. Cada orden reúne la conversación de WhatsApp, los documentos y el estado de los pagos. Combino extracción de datos con IA y revisión humana para detectar diferencias entre facturas y certificados de la UPME.
 
-En **Evolución Inteligente** coordiné a **3 desarrolladores** y diseñé agentes de IA para ventas, cobranza y logística. Antes, en **Konecta**, lideré equipos de **20 a 30 personas**. Esa experiencia influye en cómo diseño las automatizaciones: la persona que recibe una incidencia necesita saber qué pasó y qué puede hacer.
+En **Evolución Inteligente** diseñé agentes de IA para ventas, cobranza y logística. Desarrollé módulos en Ruby on Rails para consultar y actualizar datos y conecté WhatsApp Cloud API con el CRM y Google Sheets.
 
 <details>
-<summary><strong>Más proyectos y formación</strong></summary>
+<summary><strong>Otros proyectos, liderazgo y formación</strong></summary>
 
-- **Rocasol** · Desarrollé una pasarela con validación de pagos que procesa más de 50 millones de COP al mes.
 - **100% Huevos** · Desarrollé un flujo de preventa que identifica clientes a menos de 5 km y activa el contacto comercial.
 - **Distribución** · Participé en un asistente de IA que organiza rutas y prioridades de entrega.
-- **Emergia** · Automaticé informes de planificación operativa con SQL y Google Apps Script, integrando datos de telefonía, CRM y asistencia.
+- **Emergia** · Automaticé informes con SQL y Google Apps Script, integrando datos de telefonía, CRM y asistencia.
+- **Konecta** · Coordiné formación, seguimiento individual y planes de mejora a partir de indicadores de calidad y servicio.
 
-Estudio Ingeniería de Sistemas y Telecomunicaciones en la Universidad de Manizales. Trabajo con APIs REST, webhooks, WhatsApp Cloud API y Ruby on Rails.
+Estudio Ingeniería de Sistemas y Telecomunicaciones en la Universidad de Manizales.
 
 </details>

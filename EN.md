@@ -1,8 +1,23 @@
-![Sebastián Jurado · AI Automation Engineer · Manizales, Colombia](assets/manizales.svg)
+![Sebastián Jurado García · AI Automation Engineer · Manizales, Colombia](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/cable.svg)
 
-**[Español](https://github.com/iamjuradx)** · [LinkedIn](https://www.linkedin.com/in/sebastianjuradx1998) · [Email](mailto:juansebastianjuradogarcia@gmail.com)
+<p align="center">
+  <a href="https://www.linkedin.com/in/sebastianjuradx1998"><img width="21%" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:juansebastianjuradogarcia@gmail.com"><img width="21%" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/mail.svg" alt="Email"></a>
+  <a href="https://github.com/iamjuradx?tab=repositories"><img width="21%" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/github.svg" alt="GitHub"></a>
+  <a href="https://www.youtube.com/@SebastianJurado98"><img width="21%" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/youtube.svg" alt="YouTube"></a>
+</p>
 
-I’m **Sebastián Jurado García**, Operations Lead at **PASIMÉTRICA**. I build workflow automations with Python, JavaScript and n8n. One question I keep coming back to is what happens to the person on the other end when an AI system reads one digit wrong.
+[Español](https://github.com/iamjuradx)　·　[Try Replay](lab/README.md)　·　[▶ Turno de noche](turno/inicio.md)
+
+I lead operations at **PASIMÉTRICA**. I build automations in Python, JavaScript and n8n and connect WhatsApp to CRM systems. A practical question behind my work is how to keep a webhook retry from creating a second order.
+
+| Payments | Product engineering | Operations |
+| :--- | :--- | :--- |
+| **COP 50M+ per month** processed by the payment gateway I built for Rocasol. | **3 developers** coordinated on an AI product at Evolución Inteligente. | **20–30 agents** per team under my supervision at Konecta for Simyo Spain. |
+
+## Tools I work with
+
+![n8n, RPA, Google Apps Script, AI Agents, REST APIs, Python, JavaScript, Ruby on Rails, SQL, Node.js, WhatsApp Cloud API, Webhooks, React, Google Cloud, Heroku, Salesforce, Zendesk, Google Sheets, Power BI](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/stack.svg)
 
 ## Five messages. How many events would you store?
 
@@ -25,16 +40,16 @@ Three distinct events are stored. The third delivery repeats an earlier message 
 
 At **PASIMÉTRICA** I help define requirements, develop and test a CRM for VAT refund requests. It brings WhatsApp conversations, documents and payment status together in one place. I combine AI-assisted extraction with human review to catch discrepancies between invoices and certificates.
 
-At **Evolución Inteligente** I coordinated **three developers** and designed AI agents for sales, collections and logistics. At **Konecta** I led teams of **20–30 people**. I design for the colleague who will have to investigate the next exception.
+At **Evolución Inteligente** I designed AI agents for sales, collections and logistics. I built Ruby on Rails modules for querying and updating records and connected WhatsApp Cloud API to a CRM and Google Sheets.
 
 <details>
-<summary><strong>Selected projects and education</strong></summary>
+<summary><strong>Other projects, leadership and education</strong></summary>
 
-- **Rocasol** · Built a payment gateway that processes over COP 50 million per month.
 - **100% Huevos** · Built a presales workflow that identifies customers within 5 km and initiates outreach.
 - **Logistics** · Helped build an AI assistant for daily route planning and delivery prioritization.
 - **Emergia** · Automated workforce reports with SQL and Google Apps Script, combining CRM, attendance and telephony data.
+- **Konecta** · Coordinated training, individual coaching and improvement plans based on service quality metrics.
 
-I study Systems and Telecommunications Engineering at Universidad de Manizales. I work with REST APIs, webhooks, WhatsApp Cloud API and Ruby on Rails.
+I study Systems and Telecommunications Engineering at Universidad de Manizales.
 
 </details>
