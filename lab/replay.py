@@ -1,7 +1,7 @@
-"""Replay synthetic webhook deliveries with Python 3.10+ and SQLite."""
+"""Replay synthetic webhook deliveries with Python 3.10+."""
 
 from dataclasses import dataclass
-import sqlite3
+
 
 
 @dataclass(frozen=True)
@@ -9,19 +9,6 @@ class Event:
     event_id: str
     invoice_cop: int | None
     crm_cop: int | None
-
-
-def database() -> sqlite3.Connection:
-    db = sqlite3.connect(":memory:")
-    db.execute("""
-        CREATE TABLE events (
-            event_id TEXT PRIMARY KEY,
-            invoice_cop INTEGER,
-            crm_cop INTEGER,
-            route TEXT NOT NULL
-        )
-    """)
-    return db
 
 
 def route(event: Event) -> str:
@@ -34,24 +21,15 @@ def route(event: Event) -> str:
     return "MATCH" if event.invoice_cop == event.crm_cop else "REVIEW"
 
 
-def receive(db: sqlite3.Connection, event: Event) -> str:
-    """Keep the first payload. Surface conflicting retries without overwriting it."""
+def receive(seen: dict[str, Event], event: Event) -> str:
+    """Compare a delivery to the first message received with this ID."""
     if not isinstance(event.event_id, str) or not event.event_id.strip():
         raise ValueError("Missing event ID")
     result = route(event)
-    payload = (event.invoice_cop, event.crm_cop)
-    with db:
-        inserted = db.execute(
-            "INSERT INTO events VALUES (?, ?, ?, ?) ON CONFLICT(event_id) DO NOTHING",
-            (event.event_id, *payload, result),
-        )
-        if inserted.rowcount:
-            return result
-        original = db.execute(
-            "SELECT invoice_cop, crm_cop FROM events WHERE event_id = ?",
-            (event.event_id,),
-        ).fetchone()
-        return "DUPLICATE" if payload == original else "CONFLICT"
+    if event.event_id in seen:
+        return "DUPLICATE" if seen[event.event_id] == event else "CONFLICT"
+    seen[event.event_id] = event
+    return result
 
 
 SAMPLE = (
@@ -64,14 +42,10 @@ SAMPLE = (
 
 
 def replay(events=SAMPLE):
-    db = database()
-    try:
-        for event in events:
-            print(f"{event.event_id:<8} {receive(db, event)}")
-        count = db.execute("SELECT COUNT(*) FROM events").fetchone()[0]
-        print(f"Stored events: {count}")
-    finally:
-        db.close()
+    seen = {}
+    for event in events:
+        print(f"{event.event_id:<8} {receive(seen, event)}")
+    print(f"Stored events: {len(seen)}")
 
 
 if __name__ == "__main__":
