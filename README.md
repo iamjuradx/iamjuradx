@@ -6,21 +6,19 @@
   <a href="https://github.com/iamjuradx?tab=repositories"><img width="21%" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/green-github.svg" alt="GitHub"></a>
 </p>
 
-[English version](https://github.com/iamjuradx/iamjuradx/blob/main/EN.md)　·　[Probar Replay](https://github.com/iamjuradx/iamjuradx/tree/main/lab)　·　[▶ Turno de noche](https://github.com/iamjuradx/iamjuradx/blob/main/turno/inicio.md)
+[English version](https://github.com/iamjuradx/iamjuradx/blob/main/EN.md)　·　[Turno de noche](https://github.com/iamjuradx/iamjuradx/blob/main/turno/inicio.md)
 
-Lidero operaciones en **PASIMÉTRICA**. Desarrollo automatizaciones con Python y n8n e integro WhatsApp con el CRM. Combino la extracción de datos con IA y la revisión humana para detectar diferencias entre documentos.
+Lidero operaciones en **PASIMÉTRICA**. Desarrollo automatizaciones con **Python, JavaScript y n8n** e integro WhatsApp con el CRM. Mi siguiente paso es desplegar y evaluar sistemas de IA en Azure.
 
-**Mi siguiente paso es la ingeniería de IA en la nube.** Me interesa desplegar agentes en Azure, evaluar sus respuestas y monitorear su funcionamiento en producción.
+## ¿Aceptarías esta factura?
 
-| Automatización de pagos | Desarrollo de producto | Liderazgo operativo |
-| :--- | :--- | :--- |
-| **Más de 50 millones de COP al mes** procesados por la pasarela que desarrollé para Rocasol. | **3 desarrolladores** coordinados en Evolución Inteligente para construir un producto de IA. | **20 a 30 agentes** a mi cargo por equipo en Konecta, en la operación de Simyo España. |
+El CRM y la extracción coinciden. Una segunda lectura del documento revela una diferencia de **720.000 COP**.
 
-## ¿Puede la IA equivocarse y aun así coincidir con el CRM?
+[![Caso ficticio. El documento dice 83.910.000 y ambos sistemas muestran 83.190.000.](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/audit.svg)](https://github.com/iamjuradx/iamjuradx/blob/main/eval/reto.md)
 
-Construí una demo en Python que compara los importes extraídos de seis facturas ficticias con una referencia independiente. Puedes evaluar una respuesta de ChatGPT o usar el ejemplo precargado. El código incluye una integración opcional con la API de OpenAI.
+**[Resolver seis casos aquí en GitHub →](https://github.com/iamjuradx/iamjuradx/blob/main/eval/reto.md)**　·　[Ejecutar en Colab](https://colab.research.google.com/github/iamjuradx/iamjuradx/blob/main/eval/demo.ipynb)　·　[Código y pruebas](https://github.com/iamjuradx/iamjuradx/tree/main/eval)
 
-[**Probar sin clave ↗**](https://colab.research.google.com/github/iamjuradx/iamjuradx/blob/main/eval/demo.ipynb) · [ChatGPT prompt](https://github.com/iamjuradx/iamjuradx/blob/main/eval/prompt.txt) · [Código y pruebas](https://github.com/iamjuradx/iamjuradx/tree/main/eval)
+El laboratorio compara la extracción con una referencia independiente. Puedes probar una respuesta de [ChatGPT](https://github.com/iamjuradx/iamjuradx/blob/main/eval/prompt.txt) o usar los ejemplos simulados sin clave. Las seis facturas son ficticias.
 
 ## KeAI · Ruby on Rails, n8n y automatización con código
 
@@ -53,6 +51,12 @@ La trampa está en el último mensaje. El proveedor reutiliza el ID de un evento
 > Llegan dos avisos a la vez. Una factura no cuadra. La API deja de responder.  
 > **[Tomar la guardia →](https://github.com/iamjuradx/iamjuradx/blob/main/turno/inicio.md)**　Tres decisiones dentro de GitHub.
 
+## Liderazgo y desarrollo de producto
+
+En **Evolución Inteligente** coordiné a tres desarrolladores en un producto de IA. En **Konecta** supervisé equipos de 20 a 30 agentes para Simyo España.
+
+**Senderos de Saberes** · En la Universidad de Manizales trabajo en una aplicación educativa pensada para lugares con conectividad limitada. La versión de prueba reúne 26 fichas en dos niveles. Utiliza almacenamiento local y un servicio de caché para conservar recursos en el dispositivo.
+
 ## Del mensaje al expediente
 
 En **PASIMÉTRICA** participo en el levantamiento de requerimientos, el desarrollo y las pruebas de un CRM para devoluciones de IVA. Cada orden reúne la conversación de WhatsApp, los documentos y el estado de los pagos.
@@ -60,6 +64,7 @@ En **PASIMÉTRICA** participo en el levantamiento de requerimientos, el desarrol
 <details>
 <summary><strong>Otros proyectos, liderazgo y formación</strong></summary>
 
+- **Rocasol** · Desarrollé una pasarela de pagos.
 - **100% Huevos** · Desarrollé un flujo de preventa que identifica clientes a menos de 5 km y activa el contacto comercial.
 - **Distribución** · Participé en un asistente de IA que organiza rutas y prioridades de entrega.
 - **Emergia** · Automaticé informes con Google Apps Script, integrando datos de telefonía, CRM y asistencia.

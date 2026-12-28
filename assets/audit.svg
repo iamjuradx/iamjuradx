@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 286" width="1000" height="286" role="img" aria-label="F01 · 83.910.000 COP frente a 83.190.000 COP">
+<defs>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#234437"/></pattern>
+<linearGradient id="ray"><stop stop-color="#4dfc96" stop-opacity="0"/><stop offset=".5" stop-color="#4dfc96"/><stop offset="1" stop-color="#4dfc96" stop-opacity="0"/></linearGradient>
+<style>text{font-family:monospace;fill:#aeccba;font-size:19px}.num{font-size:31px;font-weight:bold;fill:#edfff2}.mint{fill:#61ffa5}.beam{animation:scan 4s infinite ease-in-out}.diff{animation:show 4s infinite}.path{stroke-dasharray:18 75;animation:flow 2s infinite linear}@keyframes flow{to{stroke-dashoffset:-93}}@keyframes scan{0%,100%{transform:translateY(-86px)}50%{transform:translateY(22px)}}@keyframes show{0%,28%{opacity:.15}60%,90%{opacity:1}}@media(prefers-reduced-motion:reduce){.beam,.path,.diff{animation:none}}</style></defs>
+<rect width="1000" height="286" rx="18" fill="#050e09"/><rect width="1000" height="286" rx="18" fill="url(#dots)"/>
+<path d="M292 142H710" stroke="#245034" stroke-width="2"/><path class="path" d="M292 142H710" stroke="#6cff9c" stroke-width="4"/>
+<g fill="#0b1e13" stroke="#337651"><rect x="35" y="66" width="265" height="139" rx="10"/><rect x="366" y="66" width="265" height="139" rx="10"/><rect x="698" y="66" width="265" height="139" rx="10"/></g>
+<text x="36" y="39" class="mint" letter-spacing="3">F01  /  AUDIT LAB</text><text x="961" y="39" text-anchor="end">COP</text>
+<g text-anchor="middle"><text x="168" y="110">DOCUMENTO</text><text x="498" y="110">IA · DEMO</text><text x="830" y="110">CRM</text>
+<text class="num" x="168" y="164">83.<tspan class="mint">91</tspan>0.000</text><text class="num" x="498" y="164">83.<tspan class="mint">19</tspan>0.000</text><text class="num" x="830" y="164">83.<tspan class="mint">19</tspan>0.000</text></g>
+<rect x="39" y="172" width="260" height="3" fill="url(#ray)" class="beam"/>
+<g class="diff"><path d="M131 174h36m294 0h36m296 0h36" stroke="#68ff9c" stroke-width="3"/><text class="mint" x="37" y="255" style="font-size:25px;font-weight:bold">Δ 720.000 COP</text><text x="960" y="255" text-anchor="end" class="mint">REVISIÓN HUMANA ←</text></g>
+</svg>

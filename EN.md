@@ -6,21 +6,19 @@
   <a href="https://github.com/iamjuradx?tab=repositories"><img width="21%" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/green-github.svg" alt="GitHub"></a>
 </p>
 
-[Español](https://github.com/iamjuradx)　·　[Try Replay](lab/README.md)　·　[▶ Turno de noche](turno/inicio.md)
+[Español](https://github.com/iamjuradx)　·　[Turno de noche](turno/inicio.md)
 
-I lead operations at **PASIMÉTRICA**. I build automations with Python and n8n, integrate WhatsApp with a CRM and combine AI document extraction with human review.
+I lead operations at **PASIMÉTRICA**. I build automations with **Python, JavaScript and n8n** and connect WhatsApp to a CRM. My next goal is deploying and evaluating AI systems on Azure.
 
-**My next step is cloud AI engineering.** I want to deploy agents on Azure, evaluate their responses and monitor their behavior in production.
+## Would you accept this invoice?
 
-| Payments | Product engineering | Operations |
-| :--- | :--- | :--- |
-| **COP 50M+ per month** processed by the payment gateway I built for Rocasol. | **3 developers** coordinated on an AI product at Evolución Inteligente. | **20–30 agents** per team under my supervision at Konecta for Simyo Spain. |
+The extracted total matches the CRM. The source document reveals a **COP 720,000** discrepancy.
 
-## What if the AI and the CRM are both wrong?
+[![Synthetic invoice. The source reads 83,910,000 and both systems show 83,190,000.](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/audit.svg)](eval/reto.md)
 
-This Python demo checks six synthetic invoices against independently labeled totals. Test a ChatGPT response or explore the built-in example. An optional OpenAI API integration is included.
+**[Solve six cases on GitHub in Spanish →](eval/reto.md)**　·　[Run in Colab](https://colab.research.google.com/github/iamjuradx/iamjuradx/blob/main/eval/demo.ipynb)　·　[Python and tests](eval/README.md)
 
-[**Try without an API key ↗**](https://colab.research.google.com/github/iamjuradx/iamjuradx/blob/main/eval/demo.ipynb) · [ChatGPT prompt](https://github.com/iamjuradx/iamjuradx/blob/main/eval/prompt.txt) · [Code and tests](https://github.com/iamjuradx/iamjuradx/tree/main/eval)
+The lab checks extracted totals against independent labels. Try a [ChatGPT response](eval/prompt.txt) or run the simulated examples without a key. All six invoices are synthetic.
 
 ## KeAI · Ruby on Rails, n8n and custom automation
 
@@ -49,6 +47,12 @@ Three distinct events are stored. The third delivery repeats an earlier message 
 
 **[Play Turno de noche](turno/inicio.md)** · A three-decision incident simulation in Spanish, playable on GitHub.
 
+## Leadership and product development
+
+I coordinated three developers on an AI product at **Evolución Inteligente** and supervised teams of 20–30 agents supporting Simyo Spain at **Konecta**.
+
+**Senderos de Saberes** · At Universidad de Manizales I work on a mobile learning app for areas with limited connectivity. The preview includes 26 learning cards across two levels and uses local storage and a service worker to cache resources.
+
 ## From a message to a case
 
 At **PASIMÉTRICA** I help define requirements, develop and test a CRM for VAT refund requests. It brings WhatsApp conversations, documents and payment status together in one place.
@@ -56,6 +60,7 @@ At **PASIMÉTRICA** I help define requirements, develop and test a CRM for VAT r
 <details>
 <summary><strong>Other projects, leadership and education</strong></summary>
 
+- **Rocasol** · Built a payment gateway.
 - **100% Huevos** · Built a presales workflow that identifies customers within 5 km and initiates outreach.
 - **Logistics** · Helped build an AI assistant for daily route planning and delivery prioritization.
 - **Emergia** · Automated workforce reports with Google Apps Script, combining CRM, attendance and telephony data.
