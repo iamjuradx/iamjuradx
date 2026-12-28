@@ -11,11 +11,23 @@ I work with **AI agents, REST APIs and webhooks**. I’m especially interested i
 
 **[Try six cases in Spanish →](https://github.com/iamjuradx/iamjuradx/blob/main/eval/reto.md)**　·　[Experience](#experience)　·　[Español](https://github.com/iamjuradx)
 
-## Tools
+## Tools and experience
 
-![Python, JavaScript, Ruby on Rails, n8n, Google Apps Script, Docker, Ubuntu, Git](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/toolkit.svg)
+| Tools | How I’ve used them |
+| --- | --- |
+| ![Python](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-python.svg) ![AI Agents](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-ai.svg) | I designed sales and collections agents. In my Python lab, I evaluate totals extracted from synthetic invoices. |
+| ![n8n](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-n8n.svg) ![WhatsApp API](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-whatsapp.svg) | At KeAI, I connected WhatsApp to the CRM and Google Sheets to update records. |
+| ![Ruby on Rails](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-rails.svg) ![REST APIs](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-rest.svg) | I built modules for reading and updating records and integrated applications through APIs. |
+| ![JavaScript](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-javascript.svg) ![Apps Script](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-googleappsscript.svg) | At Emergia, I automated operations reporting using telephony and CRM data. |
+| ![RPA](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-code.svg) | I automated repetitive steps in appointment scheduling and request tracking. |
+| ![Docker](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-docker.svg) ![Ubuntu](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-ubuntu.svg) | In university labs, I configured Linux services and ran applications in containers. |
+| ![Git](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-git.svg) ![Vercel](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-vercel.svg) | I worked with development branches and preview deployments for the Senderos de Saberes mobile web app. |
+| ![Team Lead](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-team.svg) | I coached agents at Konecta and coordinated product development at KeAI. |
 
-![Up to 30 agents at Konecta, three developers at KeAI, 180+ orders in the CRM and 26 learning cards in Senderos.](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/impact-en.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/results-en-dark.svg">
+  <img width="100%" alt="Up to 30 agents at Konecta, three developers at KeAI, 180+ orders in the CRM and 26 learning cards in Senderos." src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/results-en-light.svg">
+</picture>
 
 ## Automation labs
 

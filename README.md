@@ -11,11 +11,23 @@ Trabajo con **agentes de IA, APIs REST y webhooks**. Me interesa especialmente d
 
 **[Resolver seis casos →](https://github.com/iamjuradx/iamjuradx/blob/main/eval/reto.md)**　·　[Ver experiencia](#experience)　·　[English](https://github.com/iamjuradx/iamjuradx/blob/main/EN.md)
 
-## Tecnologías
+## Tecnologías y experiencia aplicada
 
-![Python, JavaScript, Ruby on Rails, n8n, Google Apps Script, Docker, Ubuntu, Git](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/toolkit.svg)
+| Tecnologías | Cómo las he usado |
+| --- | --- |
+| ![Python](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-python.svg) ![AI Agents](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-ai.svg) | Diseñé agentes para ventas y cobranza. En mi laboratorio evalúo la extracción de importes de facturas ficticias. |
+| ![n8n](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-n8n.svg) ![WhatsApp API](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-whatsapp.svg) | En KeAI conecté WhatsApp con el CRM y Google Sheets para actualizar registros. |
+| ![Ruby on Rails](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-rails.svg) ![REST APIs](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-rest.svg) | Desarrollé módulos para consultar y actualizar datos e integré aplicaciones mediante APIs. |
+| ![JavaScript](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-javascript.svg) ![Apps Script](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-googleappsscript.svg) | En Emergia automaticé reportes de operación con datos de telefonía y CRM. |
+| ![RPA](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-code.svg) | Automaticé pasos repetitivos del agendamiento de citas y el seguimiento de solicitudes. |
+| ![Docker](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-docker.svg) ![Ubuntu](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-ubuntu.svg) | En prácticas universitarias configuré servicios en Linux y ejecuté aplicaciones en contenedores. |
+| ![Git](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-git.svg) ![Vercel](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-vercel.svg) | En Senderos de Saberes trabajé con ramas de desarrollo y versiones de prueba de la aplicación móvil. |
+| ![Team Lead](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-team.svg) | En Konecta acompañé a los agentes con planes individuales de mejora. En KeAI coordiné el desarrollo de producto. |
 
-![Hasta 30 personas en Konecta, tres desarrolladores en KeAI, más de 180 órdenes en el CRM y 26 fichas en Senderos.](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/impact-es.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/results-es-dark.svg">
+  <img width="100%" alt="Hasta 30 personas en Konecta, tres desarrolladores en KeAI, más de 180 órdenes en el CRM y 26 fichas en Senderos." src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/results-es-light.svg">
+</picture>
 
 ## Laboratorios de automatización
 
