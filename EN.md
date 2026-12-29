@@ -5,50 +5,67 @@
   <a href="mailto:juansebastianjuradogarcia@gmail.com"><img src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/contact.svg" width="150" alt="Email"></a>
 </p>
 
-I lead operations at **PASIMÉTRICA**. I help build a VAT refund workflow that brings WhatsApp conversations, documents and payment status together for each case.
+I lead operations at **PASIMÉTRICA**. When an incident recurs in our VAT refund CRM, I trace it with the team, agree on a fix and test it against the case that failed.
 
-I work with **AI agents, REST APIs and webhooks**. I’m especially interested in how systems decide when a result needs human review.
+We found **8 discrepancies across 48 UPME records** when we checked them against their invoices. That’s why I choose an independent reference before automating a check.
 
 **[Try six cases in Spanish →](https://github.com/iamjuradx/iamjuradx/blob/main/eval/reto.md)**　·　[Experience](#experience)　·　[Español](https://github.com/iamjuradx)
-
-## Tools and experience
-
-| Tools | How I’ve used them |
-| --- | --- |
-| ![Python](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-python.svg) ![AI Agents](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-ai.svg) | I designed sales and collections agents. In my Python lab, I evaluate totals extracted from synthetic invoices. |
-| ![n8n](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-n8n.svg) ![WhatsApp API](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-whatsapp.svg) | At KeAI, I connected WhatsApp to the CRM and Google Sheets to update records. |
-| ![Ruby on Rails](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-rails.svg) ![REST APIs](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-rest.svg) | I built modules for reading and updating records and integrated applications through APIs. |
-| ![JavaScript](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-javascript.svg) ![Apps Script](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-googleappsscript.svg) | At Emergia, I automated operations reporting using telephony and CRM data. |
-| ![RPA](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-code.svg) | I automated repetitive steps in appointment scheduling and request tracking. |
-| ![Docker](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-docker.svg) ![Ubuntu](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-ubuntu.svg) | In university labs, I configured Linux services and ran applications in containers. |
-| ![Git](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-git.svg) ![Vercel](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-vercel.svg) | I worked with development branches and preview deployments for the Senderos de Saberes mobile web app. |
-| ![Team Lead](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/tag-team.svg) | I coached agents at Konecta and coordinated product development at KeAI. |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/results-en-dark.svg">
   <img width="100%" alt="Up to 30 agents at Konecta, three developers at KeAI, 180+ orders in the CRM and 26 learning cards in Senderos." src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/results-en-light.svg">
 </picture>
 
-## Automation labs
+## Two automation decisions
 
-### 01 · What if the AI and the CRM make the same mistake?
+Reproducible examples using synthetic data. All amounts are in Colombian pesos.
 
-I check extracted totals against independent labels on six synthetic invoices. In the first case, two transposed digits hide a **COP 720,000** discrepancy.
+### When to trust an extracted total
 
-[![Simulated invoice, AI extraction and CRM comparison](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/invoice-en.svg)](https://github.com/iamjuradx/iamjuradx/blob/main/eval/reto.md)
+I score the extraction against the invoice total. Using the CRM alone would give the wrong verdict in both cases.
 
-**[Run without a key ↗](https://colab.research.google.com/github/iamjuradx/iamjuradx/blob/main/eval/demo.ipynb)** · [Test a ChatGPT response](https://github.com/iamjuradx/iamjuradx/blob/main/eval/README.md) · [Python](https://github.com/iamjuradx/iamjuradx/blob/main/eval/check.py)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/contrast-en-dark.svg">
+  <img alt="F01 matches the CRM but is off by COP 720,000. F04 correctly reads 72 million." width="100%" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/contrast-en-light.svg">
+</picture>
 
-### 02 · Would you store the same message twice?
+**F01** · The extraction matches the CRM, but two transposed digits hide a **COP 720,000** error.
 
-Replay processes five deliveries in memory. One is an identical retry. Another reuses an ID with a different amount. That change needs review.
+**F04** · The extraction is correct. The CRM records a 12 million installment as the invoice total. I would check that field before changing the model.
 
-[![Replay · Python · MATCH, REVIEW, DUPLICATE, MISSING, CONFLICT](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/green-replay-console.svg)](https://github.com/iamjuradx/iamjuradx/tree/main/lab)
+**[Run all six cases](https://colab.research.google.com/github/iamjuradx/iamjuradx/blob/main/eval/demo.ipynb)** · [Evaluate a ChatGPT response](https://github.com/iamjuradx/iamjuradx/blob/main/eval/README.md) · [View code](https://github.com/iamjuradx/iamjuradx/blob/main/eval/check.py)
 
-**[Change the amounts ↗](https://colab.research.google.com/github/iamjuradx/iamjuradx/blob/main/lab/replay.ipynb)** · [Python](https://github.com/iamjuradx/iamjuradx/blob/main/lab/replay.py) · [Tests](https://github.com/iamjuradx/iamjuradx/blob/main/lab/test_replay.py)
+### When to ignore a retry
+
+Replay keeps the first message for each ID and checks the payload before discarding a retry.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/events-en-dark.svg">
+  <img alt="Five deliveries, three stored IDs, one duplicate and one conflict." width="100%" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/events-en-light.svg">
+</picture>
+
+**W-42** arrives twice unchanged, so I store it once. **W-41** returns one million lower. I keep the original amount and flag the conflict. The in-memory record resets after each run.
+
+**[Change an amount and replay](https://colab.research.google.com/github/iamjuradx/iamjuradx/blob/main/lab/replay.ipynb)** · [Inspect the logic](https://github.com/iamjuradx/iamjuradx/blob/main/lab/replay.py) · [View tests](https://github.com/iamjuradx/iamjuradx/blob/main/lab/test_replay.py)
+
+## Tools in practice
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/skill-python-d.svg"><img alt="Python" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/skill-python.svg" height="28" align="absmiddle"></picture> &nbsp; I compare extracted amounts with independent labels and count false matches.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/skill-n8n-d.svg"><img alt="n8n" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/skill-n8n.svg" height="28" align="absmiddle"></picture> &nbsp; I connected WhatsApp Cloud API to the CRM and Google Sheets at KE.AI.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/skill-rails-d.svg"><img alt="Ruby on Rails" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/skill-rails.svg" height="28" align="absmiddle"></picture> &nbsp; I built modules to import, retrieve and update records.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/skill-javascript-d.svg"><img alt="JavaScript" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/skill-javascript.svg" height="28" align="absmiddle"></picture> &nbsp; My [sample node](https://github.com/iamjuradx/iamjuradx/blob/main/lab/route-n8n.js) distinguishes missing amounts from invalid ones.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/skill-googleappsscript-d.svg"><img alt="Apps Script" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/skill-googleappsscript.svg" height="28" align="absmiddle"></picture> &nbsp; I automated telephony and CRM reporting to track service levels at Emergia.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/skill-docker-d.svg"><img alt="Docker" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/skill-docker.svg" height="28" align="absmiddle"></picture> &nbsp; I ran containerized services on Ubuntu Server in university labs.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/skill-git-d.svg"><img alt="Git" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/skill-git.svg" height="28" align="absmiddle"></picture> &nbsp; On Senderos de Saberes we worked on separate branches and reviewed previews on Vercel.
 
 <details>
-<summary><strong>03 · Follow a message through n8n</strong></summary>
+<summary><strong>Follow a message through n8n</strong></summary>
 
 This diagram shows how a WhatsApp webhook can route data to a CRM or Google Sheets. The lab’s JavaScript node classifies simulated amounts before routing.
 
@@ -65,28 +82,30 @@ This diagram shows how a WhatsApp webhook can route data to a CRM or Google Shee
 <details>
 <summary><strong>PASIMÉTRICA</strong> · Operations Lead · 2026 – Present</summary>
 
-I gather requirements, contribute to CRM development and testing, and coordinate document reviews and incident follow-up.
+I oversee support, prioritize incidents and test forms and calculation rules for VAT refund requests. I automate steps in appointment scheduling and request tracking with n8n, Apps Script and REST APIs.
 
 </details>
 
 <details>
 <summary><strong>Emergia</strong> · Workforce Management Analyst · 2026</summary>
 
-I automated Google Sheets reports with Apps Script and combined telephony and CRM data for scheduling and operational monitoring.
+I forecast demand, scheduled shifts and configured service-level alerts using telephony and CRM data.
 
 </details>
 
 <details>
-<summary><strong>KeAI · Evolución Inteligente</strong> · AI Product Engineer · 2025</summary>
+<summary><strong>KE.AI · Evolución Inteligente</strong> · AI Product Engineer · 2025</summary>
 
-I coordinated three developers and designed agents for sales, collections and logistics. I built Ruby on Rails modules and integrated WhatsApp Cloud API with the CRM and Google Sheets using n8n.
+I coordinated three developers and designed AI agents for sales, collections and logistics. I helped automate payment validation for Rocasol, whose gateway processed over COP 50 million per month.
+
+The 100% Huevos presales app identified customers within 5 km. Our logistics assistant suggested routes and prioritized daily deliveries.
 
 </details>
 
 <details>
 <summary><strong>Konecta</strong> · Operations Supervisor · 2021 – 2025</summary>
 
-I supervised teams of 20–30 agents for Simyo Spain and used first-contact resolution, handling time and customer satisfaction to guide individual coaching.
+I supervised teams of 20–30 agents supporting Simyo Spain and coordinated technical escalations. I used first-contact resolution and average handling time to guide individual coaching.
 
 </details>
 
@@ -94,7 +113,7 @@ I supervised teams of 20–30 agents for Simyo Spain and used first-contact reso
 
 **Senderos de Saberes** · I work with a teammate on a learning app for areas with limited connectivity. The prototype organizes 26 plant cards across two levels. Local storage preserves progress and a service worker caches resources for offline use.
 
-I study Systems and Telecommunications Engineering at Universidad de Manizales. My infrastructure labs use Ubuntu and Docker. My next goal is to deploy and monitor AI applications on Microsoft Azure.
+I study Systems and Telecommunications Engineering at Universidad de Manizales. I’ve completed seven semesters with a 4.16 out of 5 average. My university labs included emulated AWS services (S3 and DynamoDB), Zabbix and Wazuh. My next goal is deploying and monitoring AI applications on Azure.
 
 ## Automated tests
 
@@ -102,7 +121,7 @@ I study Systems and Telecommunications Engineering at Universidad de Manizales. 
 
 [7 · Extraction](https://github.com/iamjuradx/iamjuradx/blob/main/eval/test_check.py)　·　[8 · Replay](https://github.com/iamjuradx/iamjuradx/blob/main/lab/test_replay.py)　·　[6 · n8n](https://github.com/iamjuradx/iamjuradx/blob/main/lab/test-route.cjs)
 
-The tests use synthetic inputs and simulated responses. You can run them without credentials.
+GitHub Actions [checks the graphics](https://github.com/iamjuradx/iamjuradx/blob/main/evidence.py) against the same fixtures used by the labs.
 
 ---
 

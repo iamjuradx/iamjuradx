@@ -23,3 +23,5 @@ jobs:
         run: node --test lab/test-route.cjs
       - name: Validate profile assets
         run: python3 -c "import pathlib, xml.etree.ElementTree as ET; [ET.parse(f) for f in pathlib.Path('assets').glob('*.svg')]"
+      - name: Verify diagrams against lab outputs
+        run: python3 evidence.py --check

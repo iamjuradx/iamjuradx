@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200">
+<style>text{font:600 23px Arial,sans-serif;fill:#e6f5ee}.num{font: bold 25px monospace}.label{font: bold 18px monospace;letter-spacing:1px;fill:#a1b9b4}
+.trace{stroke-dasharray:70 950;animation:scan 6s linear infinite}@keyframes scan{to{stroke-dashoffset:-1020}}
+@media(prefers-reduced-motion:reduce){.trace{animation:none}}</style>
+<rect x="1" y="1" width="998" height="198" rx="14" fill="#091512" stroke="#293f39"/>
+<text x="24" y="34" class="label">ID</text><text x="117" y="34" class="label">INVOICE</text><text x="325" y="34" class="label">MOCK AI</text><text x="537" y="34" class="label">CRM</text><text x="756" y="34" class="label">EXTRACTION</text><path d="M24 51H976" stroke="#293f39"/><text x="24" y="97" class="num" style="fill:#a1b9b4">F01</text><text x="117" y="97" class="num">83,910,000</text><text x="325" y="97" class="num" style="fill:#ffb765">83,190,000</text><text x="537" y="97" class="num">83,190,000</text><rect x="756" y="72" width="211" height="37" rx="9" fill="none" stroke="#ffb765"/><text x="770" y="98" class="" style="fill:#ffb765">Incorrect</text><path d="M24 124H976" stroke="#293f39"/><text x="24" y="169" class="num" style="fill:#a1b9b4">F04</text><text x="117" y="169" class="num">72,000,000</text><text x="325" y="169" class="num" style="fill:#5ae3aa">72,000,000</text><text x="537" y="169" class="num">12,000,000</text><rect x="756" y="144" width="211" height="37" rx="9" fill="none" stroke="#5ae3aa"/><text x="770" y="170" class="" style="fill:#5ae3aa">Correct</text>
+<path d="M24 51H976" stroke="#5ae3aa" stroke-width="2" class="trace"/>
+</svg>
