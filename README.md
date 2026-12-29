@@ -1,28 +1,19 @@
-![Sebastián Jurado · AI Automation Engineer](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/cover.svg)
+![Sebastián Jurado · AI Automation Engineer](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/cover.svg?v=night1)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sebastianjuradx1998/"><img src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/connect.svg" width="150" alt="LinkedIn"></a>
   <a href="mailto:juansebastianjuradogarcia@gmail.com"><img src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/contact.svg" width="150" alt="Correo"></a>
 </p>
 
-Lidero operaciones en **PASIMÉTRICA**. Cuando se repite un incidente en el CRM de devoluciones de IVA, reviso con el equipo dónde empezó, definimos el cambio y pruebo la corrección con el caso que falló.
+Lidero operaciones en **PASIMÉTRICA**, donde defino requisitos y pruebo el CRM de devoluciones de IVA. He auditado **más de 180 órdenes**. Al comparar 48 registros de la UPME con sus facturas, detecté **8 inconsistencias**.
 
-Al contrastar **48 registros de la UPME** con sus facturas, encontramos **8 inconsistencias**. Por eso, antes de automatizar una revisión, defino con qué fuente voy a verificar el resultado.
+¿Cómo detectaría un error si la IA y el CRM coincidieran en el importe equivocado?
 
 **[Resolver seis casos →](https://github.com/iamjuradx/iamjuradx/blob/main/eval/reto.md)**　·　[Ver experiencia](#experience)　·　[English](https://github.com/iamjuradx/iamjuradx/blob/main/EN.md)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/results-es-dark.svg">
-  <img width="100%" alt="Hasta 30 personas en Konecta, tres desarrolladores en KeAI, más de 180 órdenes en el CRM y 26 fichas en Senderos." src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/results-es-light.svg">
-</picture>
+## Validación de facturas
 
-## Dos decisiones de automatización
-
-Ejemplos reproducibles con datos ficticios. Los importes están en pesos colombianos.
-
-### Cuándo confiar en la lectura de una factura
-
-Para evaluar la lectura uso el total de la factura como referencia. Comparar solo con el CRM daría el veredicto equivocado en ambos casos.
+Uso la factura original para comprobar ambos sistemas. Los dos laboratorios utilizan datos ficticios e importes en pesos colombianos.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/contrast-es-dark.svg">
@@ -35,18 +26,18 @@ Para evaluar la lectura uso el total de la factura como referencia. Comparar sol
 
 **[Probar los seis casos](https://colab.research.google.com/github/iamjuradx/iamjuradx/blob/main/eval/demo.ipynb)** · [Evaluar una respuesta de ChatGPT](https://github.com/iamjuradx/iamjuradx/blob/main/eval/README.md) · [Ver código](https://github.com/iamjuradx/iamjuradx/blob/main/eval/check.py)
 
-### Cuándo ignorar un reintento
+## Reintentos de un webhook
 
-En Replay conservo el primer mensaje de cada ID. Si vuelve a llegar, comparo los datos antes de descartarlo.
+Replay recibe cinco mensajes y guarda tres eventos únicos. Para saber qué descartar, compara el contenido de los mensajes que comparten un ID.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/events-es-dark.svg">
   <img alt="Cinco entregas, tres IDs guardados, un duplicado y un conflicto." width="100%" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/events-es-light.svg">
 </picture>
 
-**W-42** llega dos veces sin cambios. Lo registro una vez. **W-41** vuelve con un millón menos. Conservo el importe original y marco el conflicto. La memoria se reinicia al terminar la simulación.
+**W-42** llega sin cambios. **W-41** vuelve con un importe menor, así que marco el conflicto y conservo el valor original. [La prueba de reintentos](https://github.com/iamjuradx/iamjuradx/blob/main/lab/test_replay.py#L14-L17) envía el mismo evento 100 veces y verifica que quede un solo registro. Los datos se conservan en memoria durante la ejecución.
 
-**[Cambiar un importe y repetir](https://colab.research.google.com/github/iamjuradx/iamjuradx/blob/main/lab/replay.ipynb)** · [Ver la lógica](https://github.com/iamjuradx/iamjuradx/blob/main/lab/replay.py) · [Ver pruebas](https://github.com/iamjuradx/iamjuradx/blob/main/lab/test_replay.py)
+**[Cambiar un importe y repetir](https://colab.research.google.com/github/iamjuradx/iamjuradx/blob/main/lab/replay.ipynb)** · [Ver la lógica](https://github.com/iamjuradx/iamjuradx/blob/main/lab/replay.py)
 
 ## Tecnologías en uso
 
@@ -82,7 +73,7 @@ Este ejemplo ilustra cómo un webhook de WhatsApp puede dirigir datos a un CRM o
 <details>
 <summary><strong>PASIMÉTRICA</strong> · Líder de Operaciones · 2026 – Actualidad</summary>
 
-Superviso el soporte y priorizo incidencias. Defino requisitos y pruebo los formularios y las reglas de cálculo para las solicitudes de devolución ante la DIAN. Automatizo pasos del agendamiento de citas y la gestión de solicitudes con n8n, Apps Script y APIs REST.
+Priorizo incidentes, investigo su causa y vuelvo a probar el caso que falló tras cada corrección. Automatizo la programación de citas y el seguimiento de solicitudes con n8n, Apps Script y API REST.
 
 </details>
 
@@ -113,9 +104,9 @@ Supervisé equipos de 20 a 30 agentes para Simyo España y coordiné el escalami
 
 **Senderos de Saberes** · Desarrollo en equipo una aplicación educativa para zonas con conectividad limitada. El prototipo organiza 26 fichas de plantas en dos niveles. Utilizamos almacenamiento local para conservar el progreso y un servicio de caché para acceder a los recursos sin conexión.
 
-Curso Ingeniería de Sistemas y Telecomunicaciones en la Universidad de Manizales. He completado siete semestres con un promedio de 4,16 sobre 5. En la universidad he practicado con servicios emulados de AWS (S3 y DynamoDB), Zabbix y Wazuh. Mi siguiente objetivo es desplegar y monitorear aplicaciones de IA en Azure.
+Curso Ingeniería de Sistemas y Telecomunicaciones en la Universidad de Manizales. He completado siete semestres con un promedio de 4,16 sobre 5. En la universidad he practicado con servicios emulados de AWS (S3 y DynamoDB), Zabbix y Wazuh.
 
-## Pruebas automatizadas
+---
 
 [![Portfolio labs](https://github.com/iamjuradx/iamjuradx/actions/workflows/labs.yml/badge.svg?branch=main)](https://github.com/iamjuradx/iamjuradx/actions/workflows/labs.yml)
 

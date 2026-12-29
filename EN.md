@@ -1,28 +1,19 @@
-![Sebastián Jurado · AI Automation Engineer](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/cover.svg)
+![Sebastián Jurado · AI Automation Engineer](https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/cover.svg?v=night1)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sebastianjuradx1998/"><img src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/connect.svg" width="150" alt="LinkedIn"></a>
   <a href="mailto:juansebastianjuradogarcia@gmail.com"><img src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/contact.svg" width="150" alt="Email"></a>
 </p>
 
-I lead operations at **PASIMÉTRICA**. When an incident recurs in our VAT refund CRM, I trace it with the team, agree on a fix and test it against the case that failed.
+I lead operations at **PASIMÉTRICA**, where I define requirements and test the VAT refund CRM. I’ve audited **over 180 orders**. In a review of 48 UPME records, I found **8 discrepancies** against the original invoices.
 
-We found **8 discrepancies across 48 UPME records** when we checked them against their invoices. That’s why I choose an independent reference before automating a check.
+That review inspired the first lab below. What happens when an AI extraction and the CRM agree on the wrong amount?
 
 **[Try six cases in Spanish →](https://github.com/iamjuradx/iamjuradx/blob/main/eval/reto.md)**　·　[Experience](#experience)　·　[Español](https://github.com/iamjuradx)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/results-en-dark.svg">
-  <img width="100%" alt="Up to 30 agents at Konecta, three developers at KeAI, 180+ orders in the CRM and 26 learning cards in Senderos." src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/results-en-light.svg">
-</picture>
+## Invoice extraction
 
-## Two automation decisions
-
-Reproducible examples using synthetic data. All amounts are in Colombian pesos.
-
-### When to trust an extracted total
-
-I score the extraction against the invoice total. Using the CRM alone would give the wrong verdict in both cases.
+I use the original invoice to check both systems. Both labs use fictional data and amounts in Colombian pesos.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/contrast-en-dark.svg">
@@ -35,18 +26,18 @@ I score the extraction against the invoice total. Using the CRM alone would give
 
 **[Run all six cases](https://colab.research.google.com/github/iamjuradx/iamjuradx/blob/main/eval/demo.ipynb)** · [Evaluate a ChatGPT response](https://github.com/iamjuradx/iamjuradx/blob/main/eval/README.md) · [View code](https://github.com/iamjuradx/iamjuradx/blob/main/eval/check.py)
 
-### When to ignore a retry
+## Webhook retries
 
-Replay keeps the first message for each ID and checks the payload before discarding a retry.
+Replay receives five deliveries and stores three unique events. A repeated ID alone doesn't tell us whether the content changed.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/events-en-dark.svg">
   <img alt="Five deliveries, three stored IDs, one duplicate and one conflict." width="100%" src="https://raw.githubusercontent.com/iamjuradx/iamjuradx/main/assets/events-en-light.svg">
 </picture>
 
-**W-42** arrives twice unchanged, so I store it once. **W-41** returns one million lower. I keep the original amount and flag the conflict. The in-memory record resets after each run.
+**W-42** is an exact retry. **W-41** returns with a lower amount, so I flag the conflict and keep the first value. [The retry test](https://github.com/iamjuradx/iamjuradx/blob/main/lab/test_replay.py#L14-L17) sends the same event 100 times and checks that only one entry remains. State lasts for one run.
 
-**[Change an amount and replay](https://colab.research.google.com/github/iamjuradx/iamjuradx/blob/main/lab/replay.ipynb)** · [Inspect the logic](https://github.com/iamjuradx/iamjuradx/blob/main/lab/replay.py) · [View tests](https://github.com/iamjuradx/iamjuradx/blob/main/lab/test_replay.py)
+**[Change an amount and replay](https://colab.research.google.com/github/iamjuradx/iamjuradx/blob/main/lab/replay.ipynb)** · [Inspect the logic](https://github.com/iamjuradx/iamjuradx/blob/main/lab/replay.py)
 
 ## Tools in practice
 
@@ -82,7 +73,7 @@ This diagram shows how a WhatsApp webhook can route data to a CRM or Google Shee
 <details>
 <summary><strong>PASIMÉTRICA</strong> · Operations Lead · 2026 – Present</summary>
 
-I oversee support, prioritize incidents and test forms and calculation rules for VAT refund requests. I automate steps in appointment scheduling and request tracking with n8n, Apps Script and REST APIs.
+I investigate recurring incidents and retest the failing case after each fix. I automate steps in appointment scheduling and request tracking with n8n, Apps Script and REST APIs.
 
 </details>
 
@@ -113,9 +104,9 @@ I supervised teams of 20–30 agents supporting Simyo Spain and coordinated tech
 
 **Senderos de Saberes** · I work with a teammate on a learning app for areas with limited connectivity. The prototype organizes 26 plant cards across two levels. Local storage preserves progress and a service worker caches resources for offline use.
 
-I study Systems and Telecommunications Engineering at Universidad de Manizales. I’ve completed seven semesters with a 4.16 out of 5 average. My university labs included emulated AWS services (S3 and DynamoDB), Zabbix and Wazuh. My next goal is deploying and monitoring AI applications on Azure.
+I study Systems and Telecommunications Engineering at Universidad de Manizales. I’ve completed seven semesters with a 4.16 out of 5 average. My university labs included emulated AWS services (S3 and DynamoDB), Zabbix and Wazuh.
 
-## Automated tests
+---
 
 [![Portfolio labs](https://github.com/iamjuradx/iamjuradx/actions/workflows/labs.yml/badge.svg?branch=main)](https://github.com/iamjuradx/iamjuradx/actions/workflows/labs.yml)
 
